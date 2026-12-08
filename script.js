@@ -10,7 +10,7 @@ const skill = document.querySelectorAll("skills li");
 
 skill.forEach(present => {
      present.classList.add("highlight");
-});
+    });
 
 const newStyle = document.querySelector("h1");
 newStyle.style.color = "steelblue"
